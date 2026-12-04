@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MiddleCrop</string>
+    <string name="intro">Pick an image, then drag the top/bottom line to select the middle band. The rest is stitched together.</string>
+    <string name="pick_image">Pick an image</string>
+    <string name="drag_lines">Drag the top or bottom line to select the band to remove</string>
+    <string name="save_stitch">Save stitched image</string>
+    <string name="reset">Reset lines</string>
+</resources>
